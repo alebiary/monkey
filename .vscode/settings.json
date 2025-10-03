@@ -1,0 +1,17 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true
+    },
+    "hide-files.files": [],
+    "bun.runtime": "/Users/mo/.local/share/mise/shims/bun",
+    "go.goroot": "/Users/mo/.local/share/mise/installs/go/1.25.1",
+    "go.alternateTools": {
+        "go": "/Users/mo/.local/share/mise/shims/go",
+        "dlv": "/Users/mo/.local/share/mise/shims/dlv",
+        "gopls": "/Users/mo/.local/share/mise/shims/gopls"
+    }
+}
