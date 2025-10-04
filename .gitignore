@@ -32,4 +32,5 @@ go.work.sum
 # .vscode/
 
 # Authors code for study
-source/*
+.source/*
+.study/*
